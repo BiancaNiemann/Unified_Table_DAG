@@ -4,6 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
@@ -29,6 +30,9 @@ The entire workflow is orchestrated using **Apache Airflow**.
 
 ### ⚙️ Orchestration
 - Apache Airflow (DAG-based workflow scheduling)
+
+### 🐳 Containerization
+- Docker (containerized Airflow, PostgreSQL, and dependencies)
 
 ---
 
